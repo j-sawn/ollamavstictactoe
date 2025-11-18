@@ -1,2 +1,2 @@
-# ollamavstictactoe
+# genai-vs-tictactoe
 gdfgf
