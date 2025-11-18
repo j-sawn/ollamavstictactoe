@@ -1,2 +1,4 @@
 # genai-vs-tictactoe
-gdfgf
+* Set up React
+* Set up dependencies
+* Run program locally
